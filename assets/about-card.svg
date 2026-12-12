@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 214" width="100%" role="img" aria-label="Core Focus Areas">
+  <rect x="2" y="2" width="876" height="210" rx="20" fill="#0B1120" stroke="#243252" stroke-width="1.4"/>
+  
+    <g>
+      <rect x="24" y="22" width="268" height="170" rx="16" fill="#131C31" stroke="#243252" stroke-width="1.3"/>
+      <circle cx="52" cy="49" r="5.5" fill="#F5B700">
+        <animate attributeName="opacity" values="0.5;1;0.5" dur="2.8s" repeatCount="indefinite"/>
+      </circle>
+      <text x="66" y="54" font-family="'Poppins', 'Segoe UI', 'Helvetica Neue', Arial, 'DejaVu Sans', sans-serif" font-size="14.5" font-weight="700" letter-spacing="0.2px" fill="#F8FAFC">AI &amp; Machine Learning</text>
+      <line x1="44" y1="71" x2="272" y2="71" stroke="#243252" stroke-width="1"/>
+      <text x="44" y="95" font-family="'Poppins', 'Segoe UI', 'Helvetica Neue', Arial, 'DejaVu Sans', sans-serif" font-size="12.5" font-weight="400" letter-spacing="0.15px" fill="#CBD5E1"><tspan x="44" dy="0">Transfer learning with MobileNetV2,</tspan><tspan x="44" dy="21">tabular ensemble modeling (LightGBM),</tspan><tspan x="44" dy="21">and FastAPI inference services.</tspan></text>
+    </g>
+    
+    <g>
+      <rect x="306" y="22" width="268" height="170" rx="16" fill="#131C31" stroke="#243252" stroke-width="1.3"/>
+      <circle cx="334" cy="49" r="5.5" fill="#38BDF8">
+        <animate attributeName="opacity" values="0.5;1;0.5" dur="3.2s" repeatCount="indefinite"/>
+      </circle>
+      <text x="348" y="54" font-family="'Poppins', 'Segoe UI', 'Helvetica Neue', Arial, 'DejaVu Sans', sans-serif" font-size="14.5" font-weight="700" letter-spacing="0.2px" fill="#F8FAFC">Full-Stack &amp; Mobile</text>
+      <line x1="326" y1="71" x2="554" y2="71" stroke="#243252" stroke-width="1"/>
+      <text x="326" y="95" font-family="'Poppins', 'Segoe UI', 'Helvetica Neue', Arial, 'DejaVu Sans', sans-serif" font-size="12.5" font-weight="400" letter-spacing="0.15px" fill="#CBD5E1"><tspan x="326" dy="0">Building web platforms with Laravel 13</tspan><tspan x="326" dy="21">&amp; Next.js alongside offline-ready</tspan><tspan x="326" dy="21">React Native &amp; Expo mobile apps.</tspan></text>
+    </g>
+    
+    <g>
+      <rect x="588" y="22" width="268" height="170" rx="16" fill="#131C31" stroke="#243252" stroke-width="1.3"/>
+      <circle cx="616" cy="49" r="5.5" fill="#F472B6">
+        <animate attributeName="opacity" values="0.5;1;0.5" dur="3.6s" repeatCount="indefinite"/>
+      </circle>
+      <text x="630" y="54" font-family="'Poppins', 'Segoe UI', 'Helvetica Neue', Arial, 'DejaVu Sans', sans-serif" font-size="14.5" font-weight="700" letter-spacing="0.2px" fill="#F8FAFC">UI/UX &amp; Data Design</text>
+      <line x1="608" y1="71" x2="836" y2="71" stroke="#243252" stroke-width="1"/>
+      <text x="608" y="95" font-family="'Poppins', 'Segoe UI', 'Helvetica Neue', Arial, 'DejaVu Sans', sans-serif" font-size="12.5" font-weight="400" letter-spacing="0.15px" fill="#CBD5E1"><tspan x="608" dy="0">Designing dark-mode interfaces in</tspan><tspan x="608" dy="21">Figma, vector assets in CorelDRAW,</tspan><tspan x="608" dy="21">and analytical charts in Python.</tspan></text>
+    </g>
+    
+</svg>

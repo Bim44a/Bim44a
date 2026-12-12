@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 76" width="100%" role="img" aria-label="Featured Engineering &amp; AI Projects">
+  <rect x="2" y="2" width="876" height="72" rx="16" fill="#0D1424" stroke="#243252" stroke-width="1.2"/>
+  <rect x="22" y="18" width="4.5" height="40" rx="2.25" fill="#FFD166">
+    <animate attributeName="opacity" values="0.55;1;0.55" dur="3s" repeatCount="indefinite"/>
+  </rect>
+  <text x="40" y="28" font-family="'JetBrains Mono', 'Fira Code', Consolas, 'DejaVu Sans Mono', monospace" font-size="11" font-weight="600" letter-spacing="1.5px" fill="#FFD166">03  •  SELECTED WORKS</text>
+  <text x="40" y="54" font-family="'Poppins', 'Segoe UI', 'Helvetica Neue', Arial, 'DejaVu Sans', sans-serif" font-size="19.5" font-weight="700" letter-spacing="0.3px" fill="#F8FAFC">Featured Engineering &amp; AI Projects</text>
+  <line x1="560" y1="38" x2="824" y2="38" stroke="#243252" stroke-width="1.2" stroke-dasharray="4 4"/>
+  <path d="M846 28 L848.2 34.8 L855 37 L848.2 39.2 L846 46 L843.8 39.2 L837 37 L843.8 34.8 Z" fill="#FFD166">
+    <animate attributeName="opacity" values="0.4;1;0.4" dur="2.6s" repeatCount="indefinite"/>
+  </path>
+</svg>
