@@ -1,0 +1,11 @@
+<svg width="840" height="58" viewBox="0 0 840 58" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect x="0" y="4" width="840" height="50" rx="16" fill="#090D16" stroke="#24324F" stroke-width="1.2"/>
+  <rect x="14" y="12" width="34" height="34" rx="11" fill="#131C31" stroke="#C4B5FD" stroke-width="1.2"/>
+  <text x="31" y="34" text-anchor="middle" fill="#C4B5FD" font-family="'SF Pro Rounded', 'Fredoka', 'Poppins', ui-rounded, sans-serif" font-size="14" font-weight="800">04</text>
+
+  <text x="60" y="25" fill="#C4B5FD" font-family="'SF Pro Rounded', 'Fredoka', 'Poppins', ui-rounded, sans-serif" font-size="10" font-weight="700" letter-spacing="1.5">PUBLICATIONS</text>
+  <text x="60" y="44" fill="#FFFFFF" font-family="'SF Pro Rounded', 'Fredoka', 'Nunito', 'Poppins', ui-rounded, sans-serif" font-size="17.5" font-weight="800">Published Scientific Article</text>
+
+  <rect x="692" y="16" width="132" height="26" rx="13" fill="#131C31"/>
+  <text x="758" y="33" text-anchor="middle" fill="#DDD6FE" font-family="'SF Pro Rounded', 'Fredoka', 'Poppins', ui-rounded, sans-serif" font-size="10.5" font-weight="700">✦ JTIM 2026</text>
+</svg>
