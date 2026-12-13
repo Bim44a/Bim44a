@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="./assets/hero.svg" alt="Bima Adi Nugroho - Integrity is everything" width="100%" />
+  <img src="./assets/hero.svg" alt="Bima Adi Nugroho - Artificial Intelligence" width="100%" />
 </div>
 
 <div align="center">
