@@ -19,7 +19,7 @@
   <img src="./assets/section-about.svg" alt="About Me" width="100%" />
 </div>
 
-Hi! I'm **Bima Adi Nugroho**, an Informatics undergraduate specializing in building **end-to-end Artificial Intelligence** solutions—bridging rigorous **Machine Learning** and **Computer Vision** experimentation with production-ready web and mobile applications. With published research experience and hands-on deployment skills, I focus on turning complex data into reliable, user-friendly software.
+Hi! I'm **Bima Adi Nugroho**, an Informatics undergraduate specializing in building **end-to-end Artificial Intelligence** solutions bridging rigorous **Machine Learning** and **Computer Vision** experimentation with production-ready web and mobile applications. With published research experience and hands-on deployment skills, I focus on turning complex data into reliable, user-friendly software.
 
 - **Deep Learning & Computer Vision:** Built and fine-tuned multi-class image classification pipelines using **MobileNetV2**, **TensorFlow**, **Keras**, and **PyTorch** (including a 7-class Pekalongan batik recognition system trained on 3,700+ images).
 - **Machine Learning & Data Mining:** Experienced in tabular data modeling, feature selection, imbalanced-data handling (*SMOTENC*), and benchmarked **5-fold cross-validation** workflows using **LightGBM**, **XGBoost**, and **Scikit-learn** etc.
@@ -48,7 +48,7 @@ Hi! I'm **Bima Adi Nugroho**, an Informatics undergraduate specializing in build
 </div>
 
 <div align="center">
-  <a href="https://github.com/Bim44a?tab=repositories"><img src="https://img.shields.io/badge/ScanTik_Pekalongan_(Batik_AI)-131C31?style=for-the-badge&logo=github&logoColor=F5B700" alt="ScanTik Pekalongan Repo" /></a>
+  <a href="https://github.com/Bim44a/ScanTik"><img src="https://img.shields.io/badge/ScanTik_Pekalongan_(Batik_AI)-131C31?style=for-the-badge&logo=github&logoColor=F5B700" alt="ScanTik Pekalongan Repo" /></a>
   <a href="https://github.com/Bim44a/orientasi-jelajah-aman"><img src="https://img.shields.io/badge/Jelajah_Aman_(orientasi--jelajah--aman)-131C31?style=for-the-badge&logo=github&logoColor=34D399" alt="Jelajah Aman Repo" /></a>
   <a href="https://github.com/Bim44a/Integrasi-Sistem-Finalisasi"><img src="https://img.shields.io/badge/Sistem_Perpustakaan_(Integrasi--Sistem--Finalisasi)-131C31?style=for-the-badge&logo=github&logoColor=38BDF8" alt="Sistem Informasi Perpustakaan Repo" /></a>
   <a href="https://github.com/Bim44a?tab=repositories"><img src="https://img.shields.io/badge/Lihat_Semua_Repositori_(@Bim44a)-F5B700?style=for-the-badge&logo=github&logoColor=090D16" alt="All Repositories" /></a>
