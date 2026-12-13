@@ -1,0 +1,118 @@
+<svg width="840" height="268" viewBox="0 0 840 268" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <!-- Card 1: Deep Learning & Computer Vision -->
+  <g transform="translate(0, 6)">
+    <rect width="412" height="122" rx="18" fill="#090D16" stroke="#24324F" stroke-width="1.2"/>
+    <circle cx="24" cy="26" r="6" fill="#F5B700"/>
+    <text x="38" y="31" fill="#FFFFFF" font-family="'SF Pro Rounded', 'Fredoka', 'Nunito', 'Poppins', ui-rounded, sans-serif" font-size="15" font-weight="700">Deep Learning &amp; Computer Vision</text>
+
+    <!-- Row 1 -->
+    <rect x="18" y="46" width="76" height="28" rx="14" fill="#131C31" stroke="#F5B700" stroke-width="1"/>
+    <text x="56" y="64" text-anchor="middle" fill="#FDE68A" font-family="'SF Pro Rounded', 'Fredoka', 'Poppins', ui-rounded, sans-serif" font-size="11.5" font-weight="700">PyTorch</text>
+
+    <rect x="102" y="46" width="94" height="28" rx="14" fill="#131C31" stroke="#283858"/>
+    <text x="149" y="64" text-anchor="middle" fill="#FFFFFF" font-family="'SF Pro Rounded', 'Fredoka', 'Poppins', ui-rounded, sans-serif" font-size="11.5" font-weight="600">TensorFlow</text>
+
+    <rect x="204" y="46" width="66" height="28" rx="14" fill="#131C31" stroke="#283858"/>
+    <text x="237" y="64" text-anchor="middle" fill="#FFFFFF" font-family="'SF Pro Rounded', 'Fredoka', 'Poppins', ui-rounded, sans-serif" font-size="11.5" font-weight="600">Keras</text>
+
+    <rect x="278" y="46" width="104" height="28" rx="14" fill="#131C31" stroke="#38BDF8" stroke-width="1"/>
+    <text x="330" y="64" text-anchor="middle" fill="#7DD3FC" font-family="'SF Pro Rounded', 'Fredoka', 'Poppins', ui-rounded, sans-serif" font-size="11.5" font-weight="700">MobileNetV2</text>
+
+    <!-- Row 2 -->
+    <rect x="18" y="82" width="76" height="28" rx="14" fill="#131C31" stroke="#283858"/>
+    <text x="56" y="100" text-anchor="middle" fill="#E2E8F0" font-family="'SF Pro Rounded', 'Fredoka', 'Poppins', ui-rounded, sans-serif" font-size="11.5" font-weight="600">OpenCV</text>
+
+    <rect x="102" y="82" width="138" height="28" rx="14" fill="#131C31" stroke="#283858"/>
+    <text x="171" y="100" text-anchor="middle" fill="#E2E8F0" font-family="'SF Pro Rounded', 'Fredoka', 'Poppins', ui-rounded, sans-serif" font-size="11.5" font-weight="600">Transfer Learning</text>
+
+    <rect x="248" y="82" width="134" height="28" rx="14" fill="#131C31" stroke="#283858"/>
+    <text x="315" y="100" text-anchor="middle" fill="#E2E8F0" font-family="'SF Pro Rounded', 'Fredoka', 'Poppins', ui-rounded, sans-serif" font-size="11.5" font-weight="600">Image Classification</text>
+  </g>
+
+  <!-- Card 2: Machine Learning & Data Mining -->
+  <g transform="translate(428, 6)">
+    <rect width="412" height="122" rx="18" fill="#090D16" stroke="#24324F" stroke-width="1.2"/>
+    <circle cx="24" cy="26" r="6" fill="#38BDF8"/>
+    <text x="38" y="31" fill="#FFFFFF" font-family="'SF Pro Rounded', 'Fredoka', 'Nunito', 'Poppins', ui-rounded, sans-serif" font-size="15" font-weight="700">Machine Learning &amp; Data Mining</text>
+
+    <!-- Row 1 -->
+    <rect x="18" y="46" width="104" height="28" rx="14" fill="#131C31" stroke="#38BDF8" stroke-width="1"/>
+    <text x="70" y="64" text-anchor="middle" fill="#7DD3FC" font-family="'SF Pro Rounded', 'Fredoka', 'Poppins', ui-rounded, sans-serif" font-size="11.5" font-weight="700">Scikit-learn</text>
+
+    <rect x="130" y="46" width="84" height="28" rx="14" fill="#131C31" stroke="#283858"/>
+    <text x="172" y="64" text-anchor="middle" fill="#FFFFFF" font-family="'SF Pro Rounded', 'Fredoka', 'Poppins', ui-rounded, sans-serif" font-size="11.5" font-weight="600">LightGBM</text>
+
+    <rect x="222" y="46" width="76" height="28" rx="14" fill="#131C31" stroke="#283858"/>
+    <text x="260" y="64" text-anchor="middle" fill="#FFFFFF" font-family="'SF Pro Rounded', 'Fredoka', 'Poppins', ui-rounded, sans-serif" font-size="11.5" font-weight="600">XGBoost</text>
+
+    <rect x="306" y="46" width="74" height="28" rx="14" fill="#131C31" stroke="#F5B700" stroke-width="1"/>
+    <text x="343" y="64" text-anchor="middle" fill="#FDE68A" font-family="'SF Pro Rounded', 'Fredoka', 'Poppins', ui-rounded, sans-serif" font-size="11.5" font-weight="700">Pandas</text>
+
+    <!-- Row 2 -->
+    <rect x="18" y="82" width="112" height="28" rx="14" fill="#131C31" stroke="#283858"/>
+    <text x="74" y="100" text-anchor="middle" fill="#E2E8F0" font-family="'SF Pro Rounded', 'Fredoka', 'Poppins', ui-rounded, sans-serif" font-size="11.5" font-weight="600">NumPy &amp; SciPy</text>
+
+    <rect x="138" y="82" width="132" height="28" rx="14" fill="#131C31" stroke="#283858"/>
+    <text x="204" y="100" text-anchor="middle" fill="#E2E8F0" font-family="'SF Pro Rounded', 'Fredoka', 'Poppins', ui-rounded, sans-serif" font-size="11.5" font-weight="600">Feature Selection</text>
+
+    <rect x="278" y="82" width="108" height="28" rx="14" fill="#131C31" stroke="#283858"/>
+    <text x="332" y="100" text-anchor="middle" fill="#E2E8F0" font-family="'SF Pro Rounded', 'Fredoka', 'Poppins', ui-rounded, sans-serif" font-size="11.5" font-weight="600">Data Cleaning</text>
+  </g>
+
+  <!-- Card 3: Backend & Web Integration -->
+  <g transform="translate(0, 140)">
+    <rect width="412" height="122" rx="18" fill="#090D16" stroke="#24324F" stroke-width="1.2"/>
+    <circle cx="24" cy="26" r="6" fill="#34D399"/>
+    <text x="38" y="31" fill="#FFFFFF" font-family="'SF Pro Rounded', 'Fredoka', 'Nunito', 'Poppins', ui-rounded, sans-serif" font-size="15" font-weight="700">Backend &amp; Web Integration</text>
+
+    <!-- Row 1 -->
+    <rect x="18" y="46" width="76" height="28" rx="14" fill="#131C31" stroke="#34D399" stroke-width="1"/>
+    <text x="56" y="64" text-anchor="middle" fill="#6EE7B7" font-family="'SF Pro Rounded', 'Fredoka', 'Poppins', ui-rounded, sans-serif" font-size="11.5" font-weight="700">FastAPI</text>
+
+    <rect x="102" y="46" width="72" height="28" rx="14" fill="#131C31" stroke="#283858"/>
+    <text x="138" y="64" text-anchor="middle" fill="#FFFFFF" font-family="'SF Pro Rounded', 'Fredoka', 'Poppins', ui-rounded, sans-serif" font-size="11.5" font-weight="600">Python</text>
+
+    <rect x="182" y="46" width="94" height="28" rx="14" fill="#131C31" stroke="#F5B700" stroke-width="1"/>
+    <text x="229" y="64" text-anchor="middle" fill="#FDE68A" font-family="'SF Pro Rounded', 'Fredoka', 'Poppins', ui-rounded, sans-serif" font-size="11.5" font-weight="700">Laravel 13</text>
+
+    <rect x="284" y="46" width="78" height="28" rx="14" fill="#131C31" stroke="#283858"/>
+    <text x="323" y="64" text-anchor="middle" fill="#FFFFFF" font-family="'SF Pro Rounded', 'Fredoka', 'Poppins', ui-rounded, sans-serif" font-size="11.5" font-weight="600">PHP 8.4</text>
+
+    <!-- Row 2 -->
+    <rect x="18" y="82" width="128" height="28" rx="14" fill="#131C31" stroke="#283858"/>
+    <text x="82" y="100" text-anchor="middle" fill="#E2E8F0" font-family="'SF Pro Rounded', 'Fredoka', 'Poppins', ui-rounded, sans-serif" font-size="11.5" font-weight="600">MySQL / MariaDB</text>
+
+    <rect x="154" y="82" width="96" height="28" rx="14" fill="#131C31" stroke="#283858"/>
+    <text x="202" y="100" text-anchor="middle" fill="#E2E8F0" font-family="'SF Pro Rounded', 'Fredoka', 'Poppins', ui-rounded, sans-serif" font-size="11.5" font-weight="600">REST APIs</text>
+
+    <rect x="258" y="82" width="118" height="28" rx="14" fill="#131C31" stroke="#283858"/>
+    <text x="317" y="100" text-anchor="middle" fill="#E2E8F0" font-family="'SF Pro Rounded', 'Fredoka', 'Poppins', ui-rounded, sans-serif" font-size="11.5" font-weight="600">Model Serving</text>
+  </g>
+
+  <!-- Card 4: Mobile & Research Workflow -->
+  <g transform="translate(428, 140)">
+    <rect width="412" height="122" rx="18" fill="#090D16" stroke="#24324F" stroke-width="1.2"/>
+    <circle cx="24" cy="26" r="6" fill="#C4B5FD"/>
+    <text x="38" y="31" fill="#FFFFFF" font-family="'SF Pro Rounded', 'Fredoka', 'Nunito', 'Poppins', ui-rounded, sans-serif" font-size="15" font-weight="700">Mobile &amp; Research Workflow</text>
+
+    <!-- Row 1 -->
+    <rect x="18" y="46" width="108" height="28" rx="14" fill="#131C31" stroke="#C4B5FD" stroke-width="1"/>
+    <text x="72" y="64" text-anchor="middle" fill="#DDD6FE" font-family="'SF Pro Rounded', 'Fredoka', 'Poppins', ui-rounded, sans-serif" font-size="11.5" font-weight="700">React Native</text>
+
+    <rect x="134" y="46" width="102" height="28" rx="14" fill="#131C31" stroke="#283858"/>
+    <text x="185" y="64" text-anchor="middle" fill="#FFFFFF" font-family="'SF Pro Rounded', 'Fredoka', 'Poppins', ui-rounded, sans-serif" font-size="11.5" font-weight="600">Expo Router</text>
+
+    <rect x="244" y="46" width="96" height="28" rx="14" fill="#131C31" stroke="#38BDF8" stroke-width="1"/>
+    <text x="292" y="64" text-anchor="middle" fill="#7DD3FC" font-family="'SF Pro Rounded', 'Fredoka', 'Poppins', ui-rounded, sans-serif" font-size="11.5" font-weight="700">TypeScript</text>
+
+    <!-- Row 2 -->
+    <rect x="18" y="82" width="76" height="28" rx="14" fill="#131C31" stroke="#283858"/>
+    <text x="56" y="100" text-anchor="middle" fill="#E2E8F0" font-family="'SF Pro Rounded', 'Fredoka', 'Poppins', ui-rounded, sans-serif" font-size="11.5" font-weight="600">SQLite</text>
+
+    <rect x="102" y="82" width="132" height="28" rx="14" fill="#131C31" stroke="#283858"/>
+    <text x="168" y="100" text-anchor="middle" fill="#E2E8F0" font-family="'SF Pro Rounded', 'Fredoka', 'Poppins', ui-rounded, sans-serif" font-size="11.5" font-weight="600">Jupyter &amp; Colab</text>
+
+    <rect x="242" y="82" width="114" height="28" rx="14" fill="#131C31" stroke="#283858"/>
+    <text x="299" y="100" text-anchor="middle" fill="#E2E8F0" font-family="'SF Pro Rounded', 'Fredoka', 'Poppins', ui-rounded, sans-serif" font-size="11.5" font-weight="600">Git &amp; GitHub</text>
+  </g>
+</svg>
