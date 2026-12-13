@@ -1,105 +1,83 @@
 <div align="center">
+  <img src="./assets/hero.svg" alt="Bima Adi Nugroho - Artificial Intelligence" width="100%" />
+</div>
 
-<!-- HERO BANNER -->
-<img src="./assets/hero-banner.svg" alt="Bima Adi Nugroho - Cozy Twilight Kawaii Banner" width="100%" />
+<div align="center">
+  <a href="#about"><img src="https://img.shields.io/badge/01_About-131C31?style=for-the-badge&labelColor=F5B700&color=131C31" alt="About" /></a>
+  <a href="#skills"><img src="https://img.shields.io/badge/02_Tech_Stack-131C31?style=for-the-badge&labelColor=38BDF8&color=131C31" alt="Tech Stack" /></a>
+  <a href="#projects"><img src="https://img.shields.io/badge/03_Projects-131C31?style=for-the-badge&labelColor=34D399&color=131C31" alt="Projects" /></a>
+  <a href="#publications"><img src="https://img.shields.io/badge/04_Publications-131C31?style=for-the-badge&labelColor=C4B5FD&color=131C31" alt="Publications" /></a>
+  <a href="#stats"><img src="https://img.shields.io/badge/05_Stats_%26_Connect-131C31?style=for-the-badge&labelColor=FB7185&color=131C31" alt="Stats" /></a>
+</div>
 
-<br/><br/>
+<div align="center">
+  <img src="./assets/focus-strip.svg" alt="Core Focus Areas" width="100%" />
+</div>
 
-<!-- QUICK NAVIGATION BAR -->
-<a href="#about-me"><img src="./assets/nav-about.svg" alt="About Me" height="44" /></a>
-&nbsp;&nbsp;
-<a href="#skill-matrix"><img src="./assets/nav-skills.svg" alt="Skill Matrix" height="44" /></a>
-&nbsp;&nbsp;
-<a href="#featured-projects"><img src="./assets/nav-projects.svg" alt="Featured Projects" height="44" /></a>
-&nbsp;&nbsp;
-<a href="#connect"><img src="./assets/nav-contact.svg" alt="Connect" height="44" /></a>
+<a name="about"></a>
+<div align="center">
+  <img src="./assets/section-about.svg" alt="About Me" width="100%" />
+</div>
 
-<br/><br/>
+Halo! Saya **Bima Adi Nugroho**, mahasiswa Informatika yang antusias mengeksplorasi **Artificial Intelligence**—mulai dari **Machine Learning**, **Deep Learning**, **Computer Vision**, hingga **Data Mining**. Saya senang merancang model yang teruji secara metodologis lalu menghubungkannya ke aplikasi nyata agar mudah digunakan.
 
-<!-- SECTION 01: ABOUT ME -->
-<div id="about-me"></div>
-<img src="./assets/header-about.svg" alt="About Me" width="100%" />
+- **Deep Learning & Computer Vision:** Membangun model klasifikasi citra dan *transfer learning* menggunakan **PyTorch**, **TensorFlow**, dan **Keras**.
+- **Machine Learning & Data Mining:** Eksplorasi pola data tabular, seleksi fitur, serta analisis performa algoritma berbasis data empiris.
+- **Web & Mobile Integration:** Menghubungkan model AI melalui **FastAPI** ke aplikasi mobile (**React Native**) serta membangun sistem informasi web dengan **Laravel**.
 
-<br/>
+<div align="center">
+  <img src="./assets/divider.svg" alt="Divider" width="100%" />
+</div>
 
-<img src="./assets/about-card.svg" alt="Core Focus Areas" width="100%" />
+<a name="skills"></a>
+<div align="center">
+  <img src="./assets/section-skills.svg" alt="Tech Stack & Tools" width="100%" />
+  <img src="./assets/skills-matrix.svg" alt="Skills Matrix" width="100%" />
+</div>
 
-<br/><br/>
+<div align="center">
+  <img src="./assets/divider.svg" alt="Divider" width="100%" />
+</div>
 
-<!-- SECTION 02: SKILL MATRIX -->
-<div id="skill-matrix"></div>
-<img src="./assets/header-skills.svg" alt="Skill Matrix" width="100%" />
+<a name="projects"></a>
+<div align="center">
+  <img src="./assets/section-projects.svg" alt="Featured Projects" width="100%" />
+  <img src="./assets/projects-grid.svg" alt="Projects Showcase" width="100%" />
+</div>
 
-<br/>
+<div align="center">
+  <a href="https://github.com/Bim44a/Integrasi-Sistem-Finalisasi"><img src="https://img.shields.io/badge/Sistem_Perpustakaan_(Repo:_Integrasi--Sistem--Finalisasi)-131C31?style=for-the-badge&logo=github&logoColor=F5B700" alt="Sistem Informasi Perpustakaan Repo" /></a>
+</div>
 
-<img src="./assets/skill-matrix.svg" alt="Bima44a Skill Matrix" width="100%" />
+<div align="center">
+  <img src="./assets/divider.svg" alt="Divider" width="100%" />
+</div>
 
-<br/><br/>
+<a name="publications"></a>
+<div align="center">
+  <img src="./assets/section-publications.svg" alt="Publications" width="100%" />
+  <img src="./assets/publications.svg" alt="Published Scientific Paper" width="100%" />
+</div>
 
-<!-- SECTION 03: FEATURED PROJECTS -->
-<div id="featured-projects"></div>
-<img src="./assets/header-projects.svg" alt="Featured Projects" width="100%" />
+<div align="center">
+  <a href="https://doi.org/10.51903/informatika.v6i1.1514"><img src="https://img.shields.io/badge/Baca_Artikel_(DOI:_10.51903/informatika.v6i1.1514)-34D399?style=for-the-badge&logo=doi&logoColor=090D16" alt="Read Paper" /></a>
+</div>
 
-<br/>
+<div align="center">
+  <img src="./assets/divider.svg" alt="Divider" width="100%" />
+</div>
 
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>🎨 ScanTik Pekalongan</h3>
-      <p>
-        End-to-end Pekalongan batik motif image classification system across 7 motif classes
-        (<em>Buketan, Jlamprang, Liong, Mega Mendung, Singa Barong, Tujuh Rupa, Negatif</em>)
-        powered by <strong>MobileNetV2</strong>, <strong>TensorFlow/Keras</strong>, and a <strong>FastAPI</strong> inference backend.
-      </p>
-      <p><code>Python</code> • <code>TensorFlow 2.21</code> • <code>FastAPI</code> • <code>Computer Vision</code></p>
-    </td>
-    <td width="50%" valign="top">
-      <h3>📊 Student Dropout Prediction Research</h3>
-      <p>
-        Comparative machine learning study evaluating single classifiers and ensemble methods
-        (<strong>LightGBM, Random Forest, AdaBoost, Stacking</strong>) alongside
-        <strong>Class Weight vs. SMOTENC</strong> imbalance handling strategies.
-      </p>
-      <p><code>LightGBM</code> • <code>Scikit-Learn</code> • <code>SMOTENC</code> • <code>Pandas</code></p>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>🌤️ Jelajah Aman Mobile App</h3>
-      <p>
-        Cross-platform weather and air-quality monitoring application engineered with offline local caching,
-        clean dark-mode cards, and smooth route navigation.
-      </p>
-      <p><code>React Native</code> • <code>Expo Router</code> • <code>TypeScript</code> • <code>SQLite</code></p>
-    </td>
-    <td width="50%" valign="top">
-      <h3>💺 Cinema-Style Lab Seat Booking UI/UX</h3>
-      <p>
-        Interactive dark-mode <strong>Figma</strong> prototype featuring cinema-style computer lab seat selection,
-        attendance tracking, and hardware damage reporting.
-      </p>
-      <p><code>Figma</code> • <code>UI/UX Prototyping</code> • <code>Design System</code></p>
-    </td>
-  </tr>
-</table>
+<a name="stats"></a>
+<div align="center">
+  <img src="./assets/section-stats.svg" alt="GitHub Stats & Connect" width="100%" />
+</div>
 
-<br/><br/>
+<div align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=Bim44a&show_icons=true&bg_color=090D16&title_color=F5B700&text_color=E2E8F0&icon_color=38BDF8&border_color=23304D&hide_border=false" height="165" alt="GitHub Stats" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Bim44a&layout=compact&bg_color=090D16&title_color=F5B700&text_color=E2E8F0&border_color=23304D&hide_border=false" height="165" alt="Top Languages" />
+</div>
 
-<!-- SECTION 04: CONNECT -->
-<div id="connect"></div>
-<img src="./assets/header-contact.svg" alt="Connect & Collaborate" width="100%" />
-
-<br/>
-
-<p>
-  Open to collaborations in <strong>Machine Learning</strong>, <strong>Computer Vision</strong>, and <strong>Full-Stack / Mobile Engineering</strong>.
-  <br/>
-  Feel free to explore my repositories or reach out directly via GitHub!
-</p>
-
-<br/>
-
-<!-- FOOTER -->
-<img src="./assets/footer-wave.svg" alt="Cozy Twilight Footer" width="100%" />
-
+<div align="center">
+  <a href="mailto:bima.adi.nugroho24077@mhs.uingusdur.ac.id"><img src="https://img.shields.io/badge/Email_Akademik-F5B700?style=for-the-badge&logo=gmail&logoColor=090D16" alt="Email" /></a>
+  <a href="https://github.com/Bim44a"><img src="https://img.shields.io/badge/GitHub_@Bim44a-131C31?style=for-the-badge&logo=github&logoColor=FFFFFF" alt="GitHub" /></a>
 </div>
