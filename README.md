@@ -19,7 +19,7 @@
   <img src="./assets/section-about.svg" alt="About Me" width="100%" />
 </div>
 
-Hi! I'm **Bima Adi Nugroho**, an Informatics undergraduate specializing in building **end-to-end Artificial Intelligence** solutions bridging rigorous **Machine Learning** and **Computer Vision** experimentation with production-ready web and mobile applications. With published research experience and hands-on deployment skills, I focus on turning complex data into reliable, user-friendly software.
+Hi! I'm **Bima Adi Nugroho**, specializing in building **end-to-end Artificial Intelligence** solutions bridging rigorous **Machine Learning** and **Computer Vision** experimentation with production-ready web and mobile applications. With published research experience and hands-on deployment skills, I focus on turning complex data into reliable, user-friendly software.
 
 - **Deep Learning & Computer Vision:** Built and fine-tuned multi-class image classification pipelines using **MobileNetV2**, **TensorFlow**, **Keras**, and **PyTorch** (including a 7-class Pekalongan batik recognition system trained on 3,700+ images).
 - **Machine Learning & Data Mining:** Experienced in tabular data modeling, feature selection, imbalanced-data handling (*SMOTENC*), and benchmarked **5-fold cross-validation** workflows using **LightGBM**, **XGBoost**, and **Scikit-learn** etc.
